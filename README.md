@@ -35,4 +35,7 @@ CORE IDEA OF BAMBOO CRAFTMANSHIP
 
 [TURNITIN_Synopsis_Bamboo_Craftsmanship.pdf](https://github.com/user-attachments/files/35665308/TURNITIN_Synopsis_Bamboo_Craftsmanship.pdf)
 
+**WEB APP**
+
+https://id-preview--c7c7af84-ed53-4659-8d81-b9c3f4a5491f.lovable.app/?utm_source=chatgpt.com
 
