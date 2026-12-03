@@ -27,6 +27,10 @@ CORE IDEA OF BAMBOO CRAFTMANSHIP
 
 [BambooCraft_AI_PPT.pptx](https://github.com/user-attachments/files/35663929/BambooCraft_AI_PPT.pptx)
 
+**LOGBOOK**
+
+[Bamboo_Craftsmanship_Log_Book.docx](https://github.com/user-attachments/files/35784597/Bamboo_Craftsmanship_Log_Book.docx)
+
 **#SYNOPSIS**
 
 [DTAI_Synopsis_Bamboo_Craftsmanship (1).pdf](https://github.com/user-attachments/files/35665164/DTAI_Synopsis_Bamboo_Craftsmanship.1.pdf)
